@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>消消乐小游戏</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="game-container">
+    <h1 class="game-title">✨ 消消乐 ✨</h1>
+    <p class="game-desc">点击相邻的方块交换位置，消除三个或更多相同的图案</p>
+    
+    <div class="game-header">
+      <div class="stat">
+        <div class="stat-label">得分</div>
+        <div class="stat-value score">0</div>
+      </div>
+      <button class="reset-btn" onclick="resetGame()">重新开始</button>
+      <div class="stat">
+        <div class="stat-label">剩余步数</div>
+        <div class="stat-value moves">30</div>
+      </div>
+    </div>
+    
+    <div class="board" id="board"></div>
+    
+    <div class="game-over" id="gameOver" style="display: none;">
+      <div class="game-over-content">
+        <div class="game-over-emoji">🎮</div>
+        <h2 class="game-over-title">游戏结束</h2>
+        <p class="game-over-desc">步数已用完</p>
+        <div class="final-score">
+          <div class="final-score-label">最终得分</div>
+          <div class="final-score-value" id="finalScore">0</div>
+        </div>
+        <button class="restart-btn" onclick="resetGame()">再来一局</button>
+      </div>
+    </div>
+  </div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
